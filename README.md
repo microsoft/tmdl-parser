@@ -129,13 +129,6 @@ Below are **all setup steps required** to run this application successfully.
 ```bash
 python -m pip install --upgrade pip
 ```
-
-### ✔ Optional (recommended): Install Docker
-
-[https://www.docker.com/products/docker-desktop/](https://www.docker.com/products/docker-desktop/)
-
----
-
 # 2️⃣ Clone the Repository
 
 ```bash
