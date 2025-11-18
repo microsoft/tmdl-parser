@@ -1,0 +1,18 @@
+[project]
+name = "tmdl_parser_app"
+version = "1.0.0"
+description = "TMDL Parser + Fabric Integration Application"
+requires-python = ">=3.10"
+
+authors = [
+    { name = "Radhouene AOUNI", email = "aouny.radhouene@gmail.com" }
+]
+
+dependencies = [
+    "requests>=2.31.0,<3.0",
+    "cryptography>=42.0.0,<43.0",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
