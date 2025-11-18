@@ -1,0 +1,26 @@
+{
+  "azure_ad": {
+    "auth_url": "https://login.microsoftonline.com/<YOUR TENANT ID HERE>/oauth2/token",
+    "tenant_id": "<YOUR TENANT ID HERE>",
+    "client_id": "<YOUR CLIENT ID HERE>",
+    "client_secret": "<YOUR KEY HERE>"
+  },
+  "powerbi": {
+    "admin_url": "https://api.powerbi.com/v1.0/myorg/admin/",
+    "pbi_scope": "https://analysis.windows.net/powerbi/api/.default",
+    "pbi_resource": "https://analysis.windows.net/powerbi/api"
+  },
+  "fabric": {
+    "endpoint": "https://api.fabric.microsoft.com/v1/",
+    "fabric_resource": "https://api.fabric.microsoft.com",
+    "azure_resource": "https://storage.azure.com/",
+    "lakehouse_path" : "<YOUR LAKEHOUSE PATH>"
+  },
+  "output": {
+    "export_reports": "Export\\Reports",
+    "export_datasets": "Export\\Datasets"
+  },
+  "global": {
+    "key": "<YOU BETTER PUT YOUR ENCRYPTION KEY SOMEWHERE SAFE>"
+  }
+}
